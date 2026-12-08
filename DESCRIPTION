@@ -1,7 +1,7 @@
 Package: neuronsDG
 Type: Package
 Title: Modelling Neurons via Dichotomized Gaussians
-Version: 1.0
+Version: 1.0.1
 Authors@R: person(given = "Michael",
                    family = "Barkasi",
                    role = c("aut", "cre"),
@@ -19,8 +19,8 @@ Config/testthat/edition: 3
 Config/Needs/website: rmarkdown
 RoxygenNote: 7.3.3
 NeedsCompilation: yes
-Packaged: 2026-11-09 16:22:11 UTC; michaelbarkasi
+Packaged: 2026-12-08 15:24:04 UTC; michaelbarkasi
 Author: Michael Barkasi [aut, cre]
 Maintainer: Michael Barkasi <barkasi@wustl.edu>
 Repository: CRAN
-Date/Publication: 2026-12-08 08:40:09 UTC
+Date/Publication: 2026-12-08 22:50:02 UTC

@@ -1,11 +1,11 @@
-5c2ed2221f765ee7e7a86e2b346fbc2f *DESCRIPTION
+8076abfaf5f6baaede7452b1660e7fba *DESCRIPTION
 a2fcd6d7eb2fddb680eb8bc24c33ff7a *NAMESPACE
 a66126882cf144e33def2b5d8ced6d04 *R/RcppExports.R
 8e7523a5cb662cfcf9b980799400df53 *R/demo_data.R
 2ec2a302719ec3e6ede4bf46928a45c7 *R/neuronsDG.R
 191fbccfa526050edccfdd9c56bbe9bc *R/preprocessing.R
 5e9e56fb5db86ba74ccb1b326a44af4f *README.md
-283f3f404240930b32eb1d5f60282c21 *inst/extdata/meta_data_kilo4demo.csv
+4eee08e23b01c12b3023352d06b084ff *inst/extdata/meta_data_kilo4demo.csv
 91b24138be7e3efdaa697b00bc443618 *man/analyze.autocorr.Rd
 34cc6876c1e17e13f477b3df9f15d1ff *man/compute.autocorr.Rd
 c92b5cba74f8134cb04dc2b1dfc39609 *man/compute.crosscorr.Rd
@@ -42,9 +42,10 @@ db19ae432505ec9246b72fc29e775b0b *man/test.sigma.assumption.Rd
 e7e420903008d635e81578916073baa6 *src/Makevars
 e7e420903008d635e81578916073baa6 *src/Makevars.win
 4f881ecf3a073c5caa28d37d377056c9 *src/RcppExports.cpp
-197c76b2c7f2326e572afd8f74a805aa *src/neuron.cpp
-5bb936d4aafd929c986252c4f249d00a *src/neuron.h
+b45680f434faecad1ec079d99ad22e70 *src/neuron.cpp
+ad708de441b7fea433160ed1760f1bff *src/neuron.h
 b15e60fcbb1871ba82d2cf44dc58f03f *tests/testthat.R
+ae781618a9d791d4dd1e1de543188cf5 *tests/testthat/Rplots.pdf
 71caaa0913656fa60084f5407a6e337e *tests/testthat/helper-fixtures.R
 5d03e6d10bef8e48ca81e22db0b4929b *tests/testthat/test-autocorrelation.R
 3f21aeac0b1af32559df3f53ac7c75d9 *tests/testthat/test-crosscorrelation.R
