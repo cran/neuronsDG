@@ -1,13 +1,14 @@
 Package: neuronsDG
 Type: Package
 Title: Modelling Neurons via Dichotomized Gaussians
-Version: 1.0.1
+Version: 1.0.2
 Authors@R: person(given = "Michael",
                    family = "Barkasi",
                    role = c("aut", "cre"),
                    email = "barkasi@wustl.edu")
 Description: Various tools for modeling neurons with dichotomized Gaussians. Defines a C++ class 'neuron' intended to model a single neuron, accessible through R functions. Provides analysis methods for autocorrelation and cross-correlation.
 License: GPL-3
+Encoding: UTF-8
 URL: https://michaelbarkasi.github.io/neuronsDG/,
         https://github.com/michaelbarkasi/neuronsDG
 BugReports: https://github.com/michaelbarkasi/neuronsDG/issues
@@ -17,10 +18,10 @@ LinkingTo: Rcpp, RcppEigen, BH, nloptr
 Suggests: testthat (>= 3.0.0), mvtnorm, Matrix, MASS
 Config/testthat/edition: 3
 Config/Needs/website: rmarkdown
-RoxygenNote: 7.3.3
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: yes
-Packaged: 2026-12-08 15:24:04 UTC; michaelbarkasi
+Packaged: 2026-12-09 15:15:42 UTC; michaelbarkasi
 Author: Michael Barkasi [aut, cre]
 Maintainer: Michael Barkasi <barkasi@wustl.edu>
 Repository: CRAN
-Date/Publication: 2026-12-08 22:50:02 UTC
+Date/Publication: 2026-12-09 20:20:31 UTC
